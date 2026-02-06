@@ -15,7 +15,7 @@ export default function ContactPage() {
       <section className="relative h-[50vh] min-h-100 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="/images/N2.jpeg"
+            src="/images/n1.jpeg"
             alt="Contact background - farming landscape"
             className="w-full h-full object-cover brightness-[0.6] scale-110"
           />
